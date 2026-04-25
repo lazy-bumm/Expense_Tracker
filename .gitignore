@@ -1,0 +1,97 @@
+# ==============================
+# Android / Kotlin / Gradle
+# ==============================
+
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local configuration
+local.properties
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Keystore files (IMPORTANT)
+*.jks
+*.keystore
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Google Services (if added later)
+google-services.json
+
+# Navigation Safe Args
+nav_graph.xml
+
+# ==============================
+# Kotlin / Java
+# ==============================
+
+# Compiled class files
+*.class
+
+# ==============================
+# OS Files
+# ==============================
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# ==============================
+# Build outputs
+# ==============================
+
+# APK / AAB
+*.apk
+*.aab
+
+# Generated folders
+out/
+
+# ==============================
+# Firebase / Crashlytics (optional)
+# ==============================
+
+firebase.json
+crashlytics.properties
+
+# ==============================
+# NDK
+# ==============================
+
+obj/
+lib/
+
+# ==============================
+# Python (if you later add scripts)
+# ==============================
+
+__pycache__/
+*.pyc
+venv/
+.env
+
+# ==============================
+# Misc
+# ==============================
+
+*.swp
+*.swo
